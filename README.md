@@ -1,4 +1,4 @@
-# Preliminary analysis of lassa receptor binding sites: SierraLeone-vs-Nigeria as an exploratory in-silico study of host pathogen co-evolution:
+# Preliminary analysis of lassa receptor binding sites: SierraLeone-vs-Nigeria as an exploratory in-silico study of host-virus interface
 ## Background:
 Lassa virus fever has been endemic to west africa for over a thousand years. The LARGE1 polymerizes the matriglycan, a linear repeating disaccharide of xylose and glucuronic acid,  onto alpha-dystroglycan, which was shown to be a high affinity receptor for LASV (Kunz et al., 2005). A paper published in 2024 by Kotliar et al. presented the GWAS of Nigeria and Sierra Leone and reported a nominal association between LARGE1 long range haplotype and reduced Lassa fever risk in Nigerian cohorts recruited for the study, but no replication in Sierra Leone.
 
