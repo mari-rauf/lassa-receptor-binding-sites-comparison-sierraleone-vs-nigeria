@@ -1,10 +1,10 @@
 # Preliminary analysis of lassa receptor binding sites: SierraLeone-vs-Nigeria as an exploratory in-silico study of host-virus interface
 ## Background:
-Lassa virus fever has been endemic to west africa for over a thousand years. The LARGE1 polymerizes the matriglycan, a linear repeating disaccharide of xylose and glucuronic acid,  onto alpha-dystroglycan, which was shown to be a high affinity receptor for LASV (Kunz et al., 2005). A paper published in 2024 by Kotliar et al. presented the GWAS of Nigeria and Sierra Leone and reported a nominal association between LARGE1 long range haplotype and reduced Lassa fever risk in Nigerian cohorts recruited for the study, but no replication in Sierra Leone.
+Lassa virus fever has been endemic to west africa for over a thousand years. The LARGE1 polymerizes the matriglycan, a linear repeating disaccharide of xylose and glucuronic acid,  onto alpha-dystroglycan, which was shown to be a high affinity receptor for LASV (Kunz et al., 2005). A paper published in 2024 by Kotliar et al. presented the GWAS of Nigeria and Sierra Leone and reported a nominal association between LARGE1 long range haplotype and reduced Lassa fever risk in the Nigerian cohort recruited in 2011-2014 for the study and the signal did not replicate the recruited Nigerian cohort in 2016-2018. In Sierra Leone there was a non significant trend (p=0.11) in the same direction in a smaller sample.
 
 
 ## Research Question: 
-At the selected binding positions (identified from Katz et al., 2022), how do the amino acids in the Nigerian and Sierra Leonean viral sequences differ and can they plausibly contribute to the non-replication of the signal in Sierra Leone?  
+At the selected binding positions (identified from Katz et al., 2022), how do the amino acids in the Nigerian and Sierra Leonean viral sequences differ and can they plausibly contribute to the non-replication of the signal in Sierra Leone? This project hypothesizes that these differences at the receptor binding positions could weaken the signal in Sierra Leone, other explanations (put forward by Kotliar et al., 2024 or else) are not excluded. 
 
 
 ## Methods:
@@ -28,9 +28,9 @@ At the selected binding positions (identified from Katz et al., 2022), how do th
 
 At the position 150, 28 of the 34 SLean sequences have Valine (V), 1 deleted, and 5 have Tyrosine (Y), while 31 out of 34 Nigerian sequences have Tyrosine(Y), 2 show unknown residues and 1 shows deletion. 
 
-At position 256 and 257, all SLean sequences in the sample show deletion except 5 which have the Arginine (R) motif, the same R is found in 33 of the NG sequences while 1 shows deletion.
+At position 256 and 257, all SLean sequences in the sample show gaps except 5 which have the Arginine (R) motif, the same R is found in 33 of the NG sequences while 1 shows a gap.
 
-At position 258, 28 SLean sequences have Aspartic acid (D), 1 is deleted, and 5 show Leucine (L). While 33 of NG sequences have Leucine and 1 shows deletion.
+At position 258, 28 SLean sequences have Aspartic acid (D), 1 is deleted, and 5 show Leucine (L). While 33 of NG sequences have Leucine and 1 shows gap.
 
 
 
@@ -43,8 +43,8 @@ Arginine (R) forms a salt bridge with the glucuronic acid (GlcA) of the matrigly
 Interestingly, though the Josiah reference strain was isolated from Sierra Leone in 1976 and has the (YRRL) motif along with the older Sierra Leonean sequences, the modern isolates from KGH show (V--D) which suggests temporal divergence i.e. the virus may have undergone evolutionary changes at the receptor binding sites. 
 
 
-### 2
-A direction that might be worth exploring into is that the non-replication of the protective variant could be due to an epigenetic change. Sierra Leone went through a brutal decade long civil war (1990s-early 2000s), one of the hotspots of which was the Eastern province (Kenema is situated in the same province) due to the diamond mines that fueled the conflict, which coincidentally is also a Lassa endemic zone. Patient recruitment for the GWAS started almost 10 years after the war. Future functional studies involving epigenetic profiling would be necessary to understand this. 
+## Future Work
+A direction (untested) that might be worth exploring into is that the non-replication of the protective variant could be due to an epigenetic change. Sierra Leone went through a brutal decade long civil war (1990s-early 2000s), one of the hotspots of which was the Eastern province (Kenema is situated in the same province) due to the diamond mines that fueled the conflict, which coincidentally is also a Lassa endemic zone. Patient recruitment for the GWAS started almost 10 years after the war. Future functional studies involving epigenetic profiling would be necessary to understand this. 
 
 ## Limitations:
 This is an exploratory in-silico study based on publicly available data and aims to only suggest possibilities. 
