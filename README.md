@@ -1,10 +1,10 @@
 # Preliminary analysis of lassa receptor binding sites: SierraLeone-vs-Nigeria as an exploratory in-silico study of host-virus interface
 ## Background:
-Lassa virus fever has been endemic to west africa for over a thousand years. The LARGE1 polymerizes the matriglycan, a linear repeating disaccharide of xylose and glucuronic acid,  onto alpha-dystroglycan, which was shown to be a high affinity receptor for LASV (Kunz et al., 2005). A paper published in 2024 by Kotliar et al. presented the GWAS of Nigeria and Sierra Leone and reported a nominal association between LARGE1 long range haplotype and reduced Lassa fever risk in the Nigerian cohort recruited in 2011-2014 for the study and the signal did not replicate the recruited Nigerian cohort in 2016-2018. In Sierra Leone there was a non significant trend (p=0.11) in the same direction in a smaller sample.
+Lassa virus fever has been present in Nigeria for over a thousand years and from there it spread to other West African countries (Andersen et al., 2015). The LARGE1 polymerizes the matriglycan, a linear repeating disaccharide of xylose and glucuronic acid,  onto alpha-dystroglycan, which was shown to be a high affinity receptor for Lassa virus (Kunz et al., 2005). A paper published in 2024 by Kotliar et al. presented the GWAS of Nigeria and Sierra Leone and reported a nominal association between LARGE1 long range haplotype and reduced Lassa fever risk in the Nigerian cohort recruited in 2011-2014 for the study and the signal did not replicate the Nigerian cohort recruited in 2016-2018. In Sierra Leone the association was not statistically significant (p=0.41).
 
 
 ## Research Question: 
-At the selected binding positions (identified from Katz et al., 2022), how do the amino acids in the Nigerian and Sierra Leonean viral sequences differ and can they plausibly contribute to the non-replication of the signal in Sierra Leone? This project hypothesizes that these differences at the receptor binding positions could weaken the signal in Sierra Leone, other explanations (put forward by Kotliar et al., 2024 or else) are not excluded. 
+At the selected binding positions (identified from Katz et al., 2022), how do the amino acids in the Nigerian and Sierra Leonean viral sequences differ, and can they plausibly contribute to the non-replication of the signal in Sierra Leone? This project hypothesizes that these differences at the receptor binding positions could weaken the signal in Sierra Leone, other explanations (put forward by Kotliar et al., 2024) are not excluded. 
 
 
 ## Methods:
@@ -26,25 +26,23 @@ At the selected binding positions (identified from Katz et al., 2022), how do th
 
 
 
-At the position 150, 28 of the 34 SLean sequences have Valine (V), 1 deleted, and 5 have Tyrosine (Y), while 31 out of 34 Nigerian sequences have Tyrosine(Y), 2 show unknown residues and 1 shows deletion. 
+At the position 150, 28 of the 34 SLean sequences have Valine (V), 1 deleted, and 5 have Tyrosine (Y), while 31 out of 34 Nigerian sequences have Tyrosine(Y), 2 show unknown residues and 1 shows a gap. 
 
 At position 256 and 257, all SLean sequences in the sample show gaps except 5 which have the Arginine (R) motif, the same R is found in 33 of the NG sequences while 1 shows a gap.
 
-At position 258, 28 SLean sequences have Aspartic acid (D), 1 is deleted, and 5 show Leucine (L). While 33 of NG sequences have Leucine and 1 shows gap.
+At position 258, 28 SLean sequences have Aspartic acid (D), 1 is deleted, and 5 show Leucine (L). While 33 of NG sequences have Leucine and 1 shows a gap.
 
 
 
 
-## Discussion and Future work: 
-
-### 1
-Arginine (R) forms a salt bridge with the glucuronic acid (GlcA) of the matriglycan (Katz et al., 2022), the absence of it in all of the SLean seq from H.sapiens suggests that the SL LASV may have an alternative route of entry which may not be strictly LARGE1 dependent, or perhaps not to the same degree as the NG one. While it is possible that the deletion could be due to an error in translation in the code but unlikely because majority (25/26) from KGH show the same pattern.
-
-Interestingly, though the Josiah reference strain was isolated from Sierra Leone in 1976 and has the (YRRL) motif along with the older Sierra Leonean sequences, the modern isolates from KGH show (V--D) which suggests temporal divergence i.e. the virus may have undergone evolutionary changes at the receptor binding sites. 
+## Discussion: 
 
 
-## Future Work
-A direction (untested) that might be worth exploring into is that the non-replication of the protective variant could be due to an epigenetic change. Sierra Leone went through a brutal decade long civil war (1990s-early 2000s), one of the hotspots of which was the Eastern province (Kenema is situated in the same province) due to the diamond mines that fueled the conflict, which coincidentally is also a Lassa endemic zone. Patient recruitment for the GWAS started almost 10 years after the war. Future functional studies involving epigenetic profiling would be necessary to understand this. 
+Arg257 forms a salt bridge with the carboxyl group of glucuronic acid (GlcA) of the matriglycan, while Arg256 contacts a xylose hydroxyl (Katz et al., 2022), the absence of it in all of the SLean seq from H.sapiens could mean that the SL LASV may have an alternative route of entry which may not be strictly LARGE1 dependent, or perhaps not to the same degree as the NG one, but only if the Sierra Leonean result is real. While it is possible that the gaps could reflect partial sequences which i am currently checking.
+
+Interestingly, though the Josiah reference strain was isolated from Sierra Leone in 1976 and has the (Y150,R256,R257,L258) pattern along with the older Sierra Leonean sequences, the modern isolates from KGH show (V--D) which suggests temporal divergence i.e. the virus may have undergone evolutionary changes at the receptor binding sites. 
+
+
 
 ## Limitations:
 This is an exploratory in-silico study based on publicly available data and aims to only suggest possibilities. 
@@ -58,6 +56,10 @@ Furthermore, future analysis containing only human derived sequences and redrawi
 Thank you to the authors of Kotliar et al. (2024) and Katz et al. (2022) for answering my questions about their respective studies.
 
 **References:** 
+
+Andersen K, Shapiro B, Matranga C ...
+Clinical Sequencing Uncovers Origins and Evolution of Lassa Virus
+Cell, 162, 738-750
 
 Kunz, S., Rojek, J. M., Kanagawa, M., Spiropoulou, C. F., Barresi, R., Campbell, K. P., & Oldstone, M. B. (2005). Posttranslational modification of α-dystroglycan, the cellular receptor for arenaviruses, by the glycosyltransferase LARGE is critical for virus binding. Journal of virology, 79(22), 14282-14296.
 
